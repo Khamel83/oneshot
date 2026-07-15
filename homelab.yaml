@@ -1,0 +1,33 @@
+schema: homelab.project/v1
+project:
+  id: oneshot
+  name: Oneshot
+  repository: https://github.com/Khamel83/oneshot
+  kind: service
+  lifecycle: development
+  owner: homelab
+monitoring:
+  state: standby
+runtime:
+  production:
+    host: mba
+    managed_by: unknown
+    unit: oneshot
+    sync_mode: pull-on-demand
+health:
+  source: homelab-api
+  checks: []
+observability:
+  event_sink: homelab-api:/observations
+  evidence_policy: sanitized
+dependencies:
+  required: []
+  optional: []
+secrets:
+  broker_consumer: oneshot
+  references: []
+operations:
+  repair_ids: []
+docs:
+  index: README.md
+  operations: docs/OPERATIONS.md
