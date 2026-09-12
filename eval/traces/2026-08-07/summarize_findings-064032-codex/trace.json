@@ -1,0 +1,54 @@
+{
+  "trace_id": "summarize_findings-2026-08-07-064032-codex",
+  "schema_version": "1",
+  "timestamp": "2026-08-07T06:40:32.846023+00:00",
+  "harness_version": "14.2",
+  "classification": {
+    "description": "Internal simulation only. Do not claim Meghan or counsel actually agreed. Act as a disciplined California family-law settlement advocate for Meghan. Use only the facts and legal rules in this prompt; ",
+    "task_class": "summarize_findings",
+    "category": "review",
+    "inferred_by": "dispatch runner"
+  },
+  "routing": {
+    "lane": "cheap",
+    "workers": [
+      "codex",
+      "manus",
+      "glm_claude",
+      "gemini_cli"
+    ],
+    "selected_worker": "codex",
+    "selection_reason": "first_available",
+    "review_with": "claude_code",
+    "fallback_lane": "balanced"
+  },
+  "prompt": {
+    "template": "dispatch_v1",
+    "word_count": 315,
+    "file_path": "prompt.md"
+  },
+  "execution": {
+    "worker": "codex",
+    "exit_code": 0,
+    "started": "2026-08-07T06:40:32.846023+00:00",
+    "completed": "2026-08-07T06:44:19.868681+00:00",
+    "duration_seconds": 227.0
+  },
+  "output": {
+    "errors": [],
+    "message_preview": "Internal simulation only. Nothing below states that Meghan, Omar, or counsel agreed. Meghan\u2019s strongest credible position is to accept an equal-time framework only if it is operationally complete and "
+  },
+  "retry": {
+    "attempt": 1,
+    "previous_traces": [],
+    "escalated": false
+  },
+  "cost": {
+    "estimated_cost_usd": 0,
+    "worker_cost_basis": "subscription"
+  },
+  "config_snapshot": {
+    "lanes_sha": "ff7dfc6"
+  },
+  "status": "succeeded"
+}

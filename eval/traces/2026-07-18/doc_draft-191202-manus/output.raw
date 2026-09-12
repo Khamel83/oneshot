@@ -1,0 +1,113 @@
+{
+  "task_id": "FAnM6kQo8n9bZf9owyWdEE",
+  "detail": {
+    "ok": true,
+    "request_id": "1b3b59fadc6e19ce40cf22079d7eae9c",
+    "task": {
+      "agent_profile": "manus-1.6-lite",
+      "created_at": "1784401924",
+      "created_by_api_key": {
+        "id": "TRML7NYNXUxnnypfXMRFWY",
+        "name": "oneshot"
+      },
+      "credit_usage": 141,
+      "id": "FAnM6kQo8n9bZf9owyWdEE",
+      "share_visibility": "private",
+      "status": "stopped",
+      "task_type": "standard",
+      "task_url": "https://manus.im/app/FAnM6kQo8n9bZf9owyWdEE",
+      "title": "Locate Official Sources for California Family-Law Cases",
+      "updated_at": "1784402429"
+    }
+  },
+  "messages": {
+    "has_more": false,
+    "messages": [
+      {
+        "id": "UXZJwIl7fPZ4HHfxU4IskE",
+        "status_update": {
+          "agent_status": "stopped",
+          "brief": "Manus finished working",
+          "description": "Manus has completed the current task and is ready for new requests or revisions."
+        },
+        "timestamp": "1784402429849",
+        "type": "status_update"
+      },
+      {
+        "assistant_message": {
+          "attachments": [
+            {
+              "content_type": "text/markdown; charset=utf-8",
+              "filename": "research.md",
+              "type": "file",
+              "url": "https://private-us-east-1.manuscdn.com/sessionFile/FAnM6kQo8n9bZf9owyWdEE/sandbox/Ka7lAjncunXxjT3zOCSyKX_1784402429458_na1fn_L2hvbWUvdWJ1bnR1L2RvY3MvcmVzZWFyY2gvY2FsaWZvcm5pYS1mYW1pbHktY2FzZS1wcmltYXJ5LXNvdXJjZXMvcmVzZWFyY2g.md?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvRkFuTTZrUW84bjliWmY5b3d5V2RFRS9zYW5kYm94L0thN2xBam5jdW5YeGpUM3pPQ1N5S1hfMTc4NDQwMjQyOTQ1OF9uYTFmbl9MMmh2YldVdmRXSjFiblIxTDJSdlkzTXZjbVZ6WldGeVkyZ3ZZMkZzYVdadmNtNXBZUzFtWVcxcGJIa3RZMkZ6WlMxd2NtbHRZWEo1TFhOdmRYSmpaWE12Y21WelpXRnlZMmcubWQiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3ODY3NTIwMDB9fX1dfQ__&Key-Pair-Id=K2QY5QTL8JSY6C&Signature=MEYCIQDhBcztGZg10Pa1TzdScALz3q7rFX4GgDcGxFPfvU~algIhAP8aPzpJgLOjc9nzqv-LktA-vsEmmcP~PpO-gXjgeXFh"
+            }
+          ],
+          "content": "Here is the comprehensive research report on California family law cases, including official source URLs, publication metadata, key holdings, and source trust analysis."
+        },
+        "id": "TUisucMzIVpepw3c4LgXrL",
+        "timestamp": "1784402429667",
+        "type": "assistant_message"
+      },
+      {
+        "assistant_message": {
+          "content": "I have successfully gathered the research data for all 13 California family law cases. I am now analyzing the findings to ensure they meet your requirements for official sources and metadata. I will also address the historical archive policies as requested."
+        },
+        "id": "oyiwZ1zxL8MEl07LQZhX8V",
+        "timestamp": "1784402366353",
+        "type": "assistant_message"
+      },
+      {
+        "id": "jJ3RXOt3vckpspDctb7Fiu",
+        "status_update": {
+          "agent_status": "running",
+          "brief": "Manus is running",
+          "description": "Manus is working on your request"
+        },
+        "timestamp": "1784402364001",
+        "type": "status_update"
+      },
+      {
+        "id": "F4A2uMCGVVYOnCNabIM6Q8",
+        "status_update": {
+          "agent_status": "running",
+          "brief": "Manus is running",
+          "description": "Manus is working on your request"
+        },
+        "timestamp": "1784402084205",
+        "type": "status_update"
+      },
+      {
+        "assistant_message": {
+          "content": "I am starting the research on the specified California family law cases. I will locate official primary sources, extract metadata and key holdings, and compile the findings into the requested report at `docs/research/california-family-case-primary-sources/research.md`. I will prioritize official government archives and distinguish them from secondary sources as requested."
+        },
+        "id": "lLcaPL2Dmhxl4or90ayHml",
+        "timestamp": "1784401934022",
+        "type": "assistant_message"
+      },
+      {
+        "id": "Wmo8dsQA78Va3je6bLRpp9-1",
+        "status_update": {
+          "agent_status": "running",
+          "brief": "Manus is running",
+          "description": "Manus is working on your request"
+        },
+        "timestamp": "1784401927104",
+        "type": "status_update"
+      },
+      {
+        "id": "7E9rYoiCak33ap6I2x2AcV",
+        "timestamp": "1784401924255",
+        "type": "user_message",
+        "user_message": {
+          "content": "Research: Locate the best available OFFICIAL or authenticated full-opinion source URLs and exact publication metadata for these California family-law cases: See v. See (1966) 64 Cal.2d 778; In re Marriage of Mix (1975) 14 Cal.3d 604; In re Marriage of Braud (1996) 45 Cal.App.4th 797; In re Marriage of Cochran (2001) 87 Cal.App.4th 1050; In re Marriage of Simonis (2023) C095193; In re Marriage of Walrath (1998) 17 Cal.4th 907; In re Marriage of Bonvino (2015) 241 Cal.App.4th 1411; In re Marriage of Valli (2014) 58 Cal.4th 1396; In re Marriage of Moore (1980) 28 Cal.3d 366; In re Marriage of Marsden (1982) 130 Cal.App.3d 426; In re Marriage of Brown (1976) 15 Cal.3d 838; In re Marriage of Gillmore (1981) 29 Cal.3d 418; In re Marriage of Lehman (1998) 18 Cal.4th 169. Query Argus in research mode via HTTP API. Prioritize courts.ca.gov PDFs or California government archives; distinguish official primary text from Stanford SCOCAL, CourtListener, Justia, and secondary summaries. For every case report court, decision date, publication status, direct downloadable source URL, source host, and whether the source is suitable for immutable local archival. Also locate California Supreme Court/Reporter historical archive policies if older official PDFs are unavailable. Identify the exact tracing/reimbursement/retirement holding passages and important factual or doctrinal limits, but do not overstate them. Write findings to docs/research/california-family-case-primary-sources/research.md with Executive Summary, per-case table, holding candidates with exact quotations/pinpoints, source trust analysis, and unresolved acquisition gaps.",
+          "message_type": "text"
+        }
+      }
+    ],
+    "ok": true,
+    "request_id": "498583a920e2a48b9dd2b22b50fe21a8",
+    "task_id": "FAnM6kQo8n9bZf9owyWdEE"
+  },
+  "status": "stopped"
+}

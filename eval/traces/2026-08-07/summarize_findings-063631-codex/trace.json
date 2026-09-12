@@ -1,0 +1,54 @@
+{
+  "trace_id": "summarize_findings-2026-08-07-063631-codex",
+  "schema_version": "1",
+  "timestamp": "2026-08-07T06:36:31.705808+00:00",
+  "harness_version": "14.2",
+  "classification": {
+    "description": "Do not use web, shell beyond reading one file, or any other tools. Read only /Volumes/2TB_SSD/GitHub/divorce/.worktrees/msa-v6-5/1shot/2026-08-06-msa-adversarial-negotiation/ROUND1_REVIEW_PACKET.md. I",
+    "task_class": "summarize_findings",
+    "category": "writing",
+    "inferred_by": "dispatch runner"
+  },
+  "routing": {
+    "lane": "cheap",
+    "workers": [
+      "manus",
+      "gemini_cli",
+      "codex",
+      "glm_claude"
+    ],
+    "selected_worker": "codex",
+    "selection_reason": "first_available",
+    "review_with": "claude_code",
+    "fallback_lane": "balanced"
+  },
+  "prompt": {
+    "template": "dispatch_v1",
+    "word_count": 78,
+    "file_path": "prompt.md"
+  },
+  "execution": {
+    "worker": "codex",
+    "exit_code": 0,
+    "started": "2026-08-07T06:36:31.705808+00:00",
+    "completed": "2026-08-07T06:39:17.062476+00:00",
+    "duration_seconds": 165.4
+  },
+  "output": {
+    "errors": [],
+    "message_preview": "| Issue | Trial-ready proof | Proof gap | Realistic adverse outcome | Hold/concede/trade recommendation | Exact safe language posture |\n|---|---|---|---|---|---|\n| Overall posture and assent | v6.5 is"
+  },
+  "retry": {
+    "attempt": 1,
+    "previous_traces": [],
+    "escalated": false
+  },
+  "cost": {
+    "estimated_cost_usd": 0,
+    "worker_cost_basis": "subscription"
+  },
+  "config_snapshot": {
+    "lanes_sha": "ff7dfc6"
+  },
+  "status": "succeeded"
+}

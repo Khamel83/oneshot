@@ -1,0 +1,54 @@
+{
+  "trace_id": "doc_draft-2026-08-07-070404-codex",
+  "schema_version": "1",
+  "timestamp": "2026-08-07T07:04:04.093723+00:00",
+  "harness_version": "14.2",
+  "classification": {
+    "description": "Create the separate internal negotiation record for the MSA v6.6 simulation. Read completely: 1shot/2026-08-06-msa-adversarial-negotiation/PROJECT.md, ROUND_1_SYNTHESIS.md, ROUND_2_SYNTHESIS.md, legal",
+    "task_class": "doc_draft",
+    "category": "writing",
+    "inferred_by": "dispatch runner"
+  },
+  "routing": {
+    "lane": "cheap",
+    "workers": [
+      "manus",
+      "gemini_cli",
+      "codex",
+      "glm_claude"
+    ],
+    "selected_worker": "codex",
+    "selection_reason": "first_available",
+    "review_with": "claude_code",
+    "fallback_lane": "balanced"
+  },
+  "prompt": {
+    "template": "dispatch_v1",
+    "word_count": 202,
+    "file_path": "prompt.md"
+  },
+  "execution": {
+    "worker": "codex",
+    "exit_code": -1,
+    "started": "2026-08-07T07:04:04.093723+00:00",
+    "completed": "2026-08-07T07:09:04.069207+00:00",
+    "duration_seconds": 300.0
+  },
+  "output": {
+    "errors": [],
+    "message_preview": "Because the record will contain California-law risk analysis, I\u2019m running Eagle\u2019s pointed legal-question gate for support, spousal support, property, custody, and consensual-reference issues before dr"
+  },
+  "retry": {
+    "attempt": 1,
+    "previous_traces": [],
+    "escalated": false
+  },
+  "cost": {
+    "estimated_cost_usd": 0,
+    "worker_cost_basis": "subscription"
+  },
+  "config_snapshot": {
+    "lanes_sha": "ff7dfc6"
+  },
+  "status": "failed"
+}

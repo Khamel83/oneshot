@@ -1,26 +1,26 @@
 {
-  "orphan_count": 127,
+  "orphan_count": 145,
   "orphan_files": [
     ".claude/agents/TEMPLATE.md",
+    ".claude/commands/adversarial-review.md",
+    ".claude/commands/conduct.md",
+    ".claude/commands/debug.md",
     ".claude/commands/dispatch.md",
+    ".claude/commands/doc.md",
     ".claude/commands/escalate-worker.md",
+    ".claude/commands/freesearch.md",
+    ".claude/commands/full.md",
+    ".claude/commands/handoff.md",
+    ".claude/commands/janitor.md",
+    ".claude/commands/research.md",
+    ".claude/commands/restore.md",
     ".claude/commands/review-worker.md",
+    ".claude/commands/short.md",
     ".claude/commands/status.md",
-    ".claude/memory/memory.md",
-    ".claude/rules/delegation-enforcement.md",
-    ".claude/skills/SKILLS_REFERENCE.md",
-    ".claude/skills/_shared/dispatch.md",
-    ".claude/skills/conduct/templates/ROADMAP.md",
-    ".claude/skills/conduct/templates/STATE.md",
-    ".janitor/digest.md",
-    ".janitor/onboarding.md",
-    ".janitor/pending-tasks-prev.md",
-    ".janitor/pending-tasks.md",
-    ".oneshot/onboarding-summary.md",
-    ".opencode/agents/cheap-worker.md",
-    ".opencode/agents/reviewer.md",
-    ".opencode/commands/conduct.md",
-    ".opencode/commands/debug.md"
+    ".claude/commands/tdd.md",
+    ".claude/commands/update.md",
+    ".claude/commands/vision.md",
+    ".claude/memory/memory.md"
   ],
-  "total_documents": 217
+  "total_documents": 237
 }

@@ -1,0 +1,29 @@
+{
+  "critical_files": [
+    {
+      "file": "scripts/claude-shell-setup.sh",
+      "sessions": 3,
+      "downstream_deps": 0
+    },
+    {
+      "file": "/tmp/oci_bashrc.txt",
+      "sessions": 2,
+      "downstream_deps": 0
+    },
+    {
+      "file": "scripts/heartbeat.sh",
+      "sessions": 1,
+      "downstream_deps": 0
+    },
+    {
+      "file": "install.sh",
+      "sessions": 1,
+      "downstream_deps": 0
+    },
+    {
+      "file": "scripts/sync-all-projects.sh",
+      "sessions": 1,
+      "downstream_deps": 0
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "task_id": "isV2Rcm2bNSSEw385avXjp",
+  "detail": {
+    "ok": true,
+    "request_id": "fa42bf7ac59a37f93f181d0b004ad526",
+    "task": {
+      "agent_profile": "manus-1.6-lite",
+      "created_at": "1784366373",
+      "created_by_api_key": {
+        "id": "TRML7NYNXUxnnypfXMRFWY",
+        "name": "oneshot"
+      },
+      "credit_usage": 184,
+      "id": "isV2Rcm2bNSSEw385avXjp",
+      "share_visibility": "private",
+      "status": "stopped",
+      "task_type": "standard",
+      "task_url": "https://manus.im/app/isV2Rcm2bNSSEw385avXjp",
+      "title": "California Family Dissolution Disclosures and Service Requirements 2026",
+      "updated_at": "1784366655"
+    }
+  },
+  "messages": {
+    "has_more": false,
+    "messages": [
+      {
+        "id": "5LZOs8MytSWGmEKip3Gkhe",
+        "status_update": {
+          "agent_status": "stopped",
+          "brief": "Manus finished working",
+          "description": "Manus has completed the current task and is ready for new requests or revisions."
+        },
+        "timestamp": "1784366655635",
+        "type": "status_update"
+      },
+      {
+        "assistant_message": {
+          "attachments": [
+            {
+              "content_type": "text/markdown; charset=utf-8",
+              "filename": "research.md",
+              "type": "file",
+              "url": "https://private-us-east-1.manuscdn.com/sessionFile/isV2Rcm2bNSSEw385avXjp/sandbox/EHojFzG0syuiqbxQ6iA5Qz_1784366655191_na1fn_L2hvbWUvdWJ1bnR1L0dpdEh1Yi9kaXZvcmNlL2RvY3MvcmVzZWFyY2gvZWFnbGUtbGVnYWwtY29ycHVzLWRpc2Nsb3N1cmVzLXNlcnZpY2UtZm9ybXMvcmVzZWFyY2g.md?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvaXNWMlJjbTJiTlNTRXczODVhdlhqcC9zYW5kYm94L0VIb2pGekcwc3l1aXFieFE2aUE1UXpfMTc4NDM2NjY1NTE5MV9uYTFmbl9MMmh2YldVdmRXSjFiblIxTDBkcGRFaDFZaTlrYVhadmNtTmxMMlJ2WTNNdmNtVnpaV0Z5WTJndlpXRm5iR1V0YkdWbllXd3RZMjl5Y0hWekxXUnBjMk5zYjNOMWNtVnpMWE5sY25acFkyVXRabTl5YlhNdmNtVnpaV0Z5WTJnLm1kIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzg2NzUyMDAwfX19XX0_&Key-Pair-Id=K2QY5QTL8JSY6C&Signature=MEQCIDGib7fSn5~O4MJ8FsptLlLQjds5y3KobpSPdLIaJPIGAiArlBecOGjkvmaNvUDChYrYWlDDubkzxe0UNGILbn~aGA__"
+            }
+          ],
+          "content": "I have completed the research on California primary authority for family dissolution disclosures, service, and deadline computation as of July 18, 2026. The final report, including citations, form revisions, and local rules, has been written to the requested path."
+        },
+        "id": "wOXp1YWRJLVD314YQpdA4k",
+        "timestamp": "1784366655429",
+        "type": "assistant_message"
+      },
+      {
+        "assistant_message": {
+          "content": "I will begin researching the California primary authority for family dissolution disclosures, service, and deadline computation as of July 18, 2026, including the specific Judicial Council forms and the impact of the *Zoheri* filings, and then compile the final report to the specified path."
+        },
+        "id": "RnMhuLdelAScRKWyeW7c0Q",
+        "timestamp": "1784366381455",
+        "type": "assistant_message"
+      },
+      {
+        "id": "p3WnrkHNwVxdy75QKQbeaF-1",
+        "status_update": {
+          "agent_status": "running",
+          "brief": "Manus is running",
+          "description": "Manus is working on your request"
+        },
+        "timestamp": "1784366373840",
+        "type": "status_update"
+      },
+      {
+        "id": "R1RVxdwOxqgwDS7zkF21OZ",
+        "timestamp": "1784366373433",
+        "type": "user_message",
+        "user_message": {
+          "content": "Research California primary authority current as of 2026-07-18 for family dissolution disclosures, service, deadline computation, and official forms implicated by the Zoheri filings: FL-100, FL-110, FL-140, FL-141, FL-142, FL-145, FL-150, FL-160, POS-050 and any directly required companion form; preliminary/final disclosures; tax-return scope; mail/electronic/personal service; proofs of service; response and motion timing; California Rules of Court and LASC local rules. Return exact citations, official URLs, form revision dates, required signatures/verification/filing/service characteristics, exceptions, and clearly separated secondary leads. Write the final report to /Volumes/2TB_SSD/GitHub/divorce/docs/research/eagle-legal-corpus-disclosures-service-forms/research.md.",
+          "message_type": "text"
+        }
+      }
+    ],
+    "ok": true,
+    "request_id": "ae52f45a23819c9c69fa07157a43e02a",
+    "task_id": "isV2Rcm2bNSSEw385avXjp"
+  },
+  "status": "stopped"
+}

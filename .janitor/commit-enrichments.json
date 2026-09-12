@@ -813,5 +813,49 @@
       ],
       "category": "script"
     }
+  },
+  "1635c56220cd9f960d796effb635247d12f2811b": {
+    "hash": "1635c56220cd",
+    "message": "fix: add PATH entries to managed block for secrets/npm-global/opencode",
+    "enriched": {
+      "summary": "Add PATH entries to managed block for secrets/npm-global/opencode",
+      "tags": [
+        "fix",
+        "path",
+        "secrets",
+        "npm-global",
+        "opencode"
+      ],
+      "category": "fix"
+    }
+  },
+  "905e20561a96ab0ff38582a52b71c3cad1c5c235": {
+    "hash": "905e20561a96",
+    "message": "fix: ZAI_API_KEY warn-not-fail, fix SHELL_TYPE env override in --install",
+    "enriched": {
+      "summary": "Fixwarning-not-fail handling for ZAI_API_KEY and correct SHELL_TYPE environment override during --install.",
+      "tags": [
+        "fix",
+        "environment",
+        "shell",
+        "install"
+      ],
+      "category": "bugfix"
+    }
+  },
+  "2244a9e0ee11090b1912ee2448e99009f3fc9f0a": {
+    "hash": "2244a9e0ee11",
+    "message": "feat: add cx/gem aliases, fix oc, canonicalize all shell functions",
+    "enriched": {
+      "summary": "Add cx/gem aliases, fix oc, and canonicalize all shell functions in claude-shell-setup.sh",
+      "tags": [
+        "feature",
+        "bugfix",
+        "refactor",
+        "shell",
+        "aliases"
+      ],
+      "category": "feat"
+    }
   }
 }

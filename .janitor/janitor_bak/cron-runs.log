@@ -1,0 +1,7 @@
+ERROR: repomix not found. Install with: npm install -g repomix
+[2026-05-04T17:12:04Z] --- Janitor cron start ---
+[2026-05-04T17:12:04Z]   Pure-compute jobs completed: JANITOR: 67 events | test gaps: 2 -- core/dispatch/run.py, core/janitor/inbox.py | 6 oversized files
+[2026-05-04T17:12:04Z]   ONBOARDING_SKIP: Expecting value: line 139 column 1 (char 759)
+[2026-05-04T17:12:04Z]   DIGEST_SKIP: [Errno 2] No such file or directory: '.janitor/usage.jsonl'
+[2026-05-04T17:12:04Z] --- Janitor cron end ---
+[2026-05-04T17:12:04Z] inbox: INBOX: no_digests (0 projects)

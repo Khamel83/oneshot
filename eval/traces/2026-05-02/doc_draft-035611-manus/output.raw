@@ -1,0 +1,69 @@
+{
+  "task_id": "bKczzVV4oPdEh6rRcs3WTB",
+  "detail": {
+    "ok": true,
+    "request_id": "5a75a63ac17b1b062c45247e8f12d395",
+    "task": {
+      "agent_profile": "manus-1.6-lite",
+      "created_at": "1777694173",
+      "created_by_api_key": {
+        "id": "TRML7NYNXUxnnypfXMRFWY",
+        "name": "oneshot"
+      },
+      "credit_usage": 4,
+      "id": "bKczzVV4oPdEh6rRcs3WTB",
+      "share_visibility": "private",
+      "status": "stopped",
+      "task_type": "standard",
+      "task_url": "https://manus.im/app/bKczzVV4oPdEh6rRcs3WTB",
+      "title": "Ready",
+      "updated_at": "1777694175"
+    }
+  },
+  "messages": {
+    "has_more": false,
+    "messages": [
+      {
+        "id": "aw4NRKGBfFPjaVLOqpUwXJ",
+        "status_update": {
+          "agent_status": "stopped",
+          "brief": "Manus finished working",
+          "description": "Manus has completed the current task and is ready for new requests or revisions."
+        },
+        "timestamp": "1777694175879",
+        "type": "status_update"
+      },
+      {
+        "assistant_message": {
+          "content": "READY"
+        },
+        "id": "GOMmnK2DF0UVuKEoxmMkgW",
+        "timestamp": "1777694175609",
+        "type": "assistant_message"
+      },
+      {
+        "id": "NvEYdtKGCRk9IzkrhmuatS-1",
+        "status_update": {
+          "agent_status": "running",
+          "brief": "Manus is running",
+          "description": "Manus is working on your request"
+        },
+        "timestamp": "1777694174420",
+        "type": "status_update"
+      },
+      {
+        "id": "ruw6eXUiOEe4u8tkXrwdlC",
+        "timestamp": "1777694173568",
+        "type": "user_message",
+        "user_message": {
+          "content": "say READY",
+          "message_type": "text"
+        }
+      }
+    ],
+    "ok": true,
+    "request_id": "4026079676ebbbcb9f318f94d6632951",
+    "task_id": "bKczzVV4oPdEh6rRcs3WTB"
+  },
+  "status": "stopped"
+}

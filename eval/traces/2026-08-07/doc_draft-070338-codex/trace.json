@@ -1,0 +1,54 @@
+{
+  "trace_id": "doc_draft-2026-08-07-070338-codex",
+  "schema_version": "1",
+  "timestamp": "2026-08-07T07:03:38.322616+00:00",
+  "harness_version": "14.2",
+  "classification": {
+    "description": "Implement the final outward-facing MSA v6.6 source in this worktree. This is a high-consequence legal settlement proposal, not a filing or execution. First read completely: 1shot/2026-08-06-msa-advers",
+    "task_class": "doc_draft",
+    "category": "writing",
+    "inferred_by": "dispatch runner"
+  },
+  "routing": {
+    "lane": "cheap",
+    "workers": [
+      "manus",
+      "gemini_cli",
+      "codex",
+      "glm_claude"
+    ],
+    "selected_worker": "codex",
+    "selection_reason": "first_available",
+    "review_with": "claude_code",
+    "fallback_lane": "balanced"
+  },
+  "prompt": {
+    "template": "dispatch_v1",
+    "word_count": 145,
+    "file_path": "prompt.md"
+  },
+  "execution": {
+    "worker": "codex",
+    "exit_code": -1,
+    "started": "2026-08-07T07:03:38.322616+00:00",
+    "completed": "2026-08-07T07:08:38.301801+00:00",
+    "duration_seconds": 300.0
+  },
+  "output": {
+    "errors": [],
+    "message_preview": "Both required documents are fully read. The v6.6 specification controls where it differs from v6.5; I\u2019m checking the repository\u2019s legal-question gate for the support/deviation, disclosure, and spousal"
+  },
+  "retry": {
+    "attempt": 1,
+    "previous_traces": [],
+    "escalated": false
+  },
+  "cost": {
+    "estimated_cost_usd": 0,
+    "worker_cost_basis": "subscription"
+  },
+  "config_snapshot": {
+    "lanes_sha": "ff7dfc6"
+  },
+  "status": "failed"
+}

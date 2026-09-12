@@ -1,0 +1,53 @@
+{
+  "trace_id": "research-2026-08-07-062618-glm_claude",
+  "schema_version": "1",
+  "timestamp": "2026-08-07T06:26:18.664581+00:00",
+  "harness_version": "14.2",
+  "classification": {
+    "description": "Return exactly READY. Do not use tools or edit files.",
+    "task_class": "research",
+    "category": "research",
+    "inferred_by": "dispatch runner"
+  },
+  "routing": {
+    "lane": "research",
+    "workers": [
+      "manus",
+      "gemini_cli",
+      "codex"
+    ],
+    "selected_worker": "glm_claude",
+    "selection_reason": "first_available",
+    "review_with": "claude_code",
+    "fallback_lane": "balanced"
+  },
+  "prompt": {
+    "template": "dispatch_v1",
+    "word_count": 10,
+    "file_path": "prompt.md"
+  },
+  "execution": {
+    "worker": "glm_claude",
+    "exit_code": 1,
+    "started": "2026-08-07T06:26:18.664581+00:00",
+    "completed": "2026-08-07T06:29:12.961463+00:00",
+    "duration_seconds": 174.3
+  },
+  "output": {
+    "errors": [],
+    "message_preview": "Failed to authenticate. API Error: 401 Model  is not supported"
+  },
+  "retry": {
+    "attempt": 1,
+    "previous_traces": [],
+    "escalated": false
+  },
+  "cost": {
+    "estimated_cost_usd": 0,
+    "worker_cost_basis": "subscription"
+  },
+  "config_snapshot": {
+    "lanes_sha": "ff7dfc6"
+  },
+  "status": "failed"
+}

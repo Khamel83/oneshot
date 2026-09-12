@@ -1,0 +1,54 @@
+{
+  "trace_id": "summarize_findings-2026-08-07-065208-codex",
+  "schema_version": "1",
+  "timestamp": "2026-08-07T06:52:08.854993+00:00",
+  "harness_version": "14.2",
+  "classification": {
+    "description": "Internal settlement simulation only; do not claim actual assent. Act as Omar's disciplined California family-law settlement advocate. Do not inspect files, use tools, or research. Meghan's simulated R",
+    "task_class": "summarize_findings",
+    "category": "review",
+    "inferred_by": "dispatch runner"
+  },
+  "routing": {
+    "lane": "cheap",
+    "workers": [
+      "codex",
+      "manus",
+      "glm_claude",
+      "gemini_cli"
+    ],
+    "selected_worker": "codex",
+    "selection_reason": "first_available",
+    "review_with": "claude_code",
+    "fallback_lane": "balanced"
+  },
+  "prompt": {
+    "template": "dispatch_v1",
+    "word_count": 414,
+    "file_path": "prompt.md"
+  },
+  "execution": {
+    "worker": "codex",
+    "exit_code": 0,
+    "started": "2026-08-07T06:52:08.854993+00:00",
+    "completed": "2026-08-07T06:55:54.749588+00:00",
+    "duration_seconds": 225.9
+  },
+  "output": {
+    "errors": [],
+    "message_preview": "Internal settlement simulation only. This is Omar\u2019s counterproposal, not actual assent, a waiver, filing, or enforceable agreement. No omitted dollar figures are being reconstructed.\n\n### Round 2 coun"
+  },
+  "retry": {
+    "attempt": 1,
+    "previous_traces": [],
+    "escalated": false
+  },
+  "cost": {
+    "estimated_cost_usd": 0,
+    "worker_cost_basis": "subscription"
+  },
+  "config_snapshot": {
+    "lanes_sha": "ff7dfc6"
+  },
+  "status": "succeeded"
+}

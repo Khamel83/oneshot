@@ -1,0 +1,52 @@
+{
+  "trace_id": "review_diff-2026-08-07-062508-gemini_cli",
+  "schema_version": "1",
+  "timestamp": "2026-08-07T06:25:08.126797+00:00",
+  "harness_version": "14.2",
+  "classification": {
+    "description": "\nYou are conducting an INTERNAL SIMULATION only. Do not contact anyone, file anything, edit files, or describe simulated positions as actual assent. Read /Volumes/2TB_SSD/GitHub/divorce/.worktrees/msa",
+    "task_class": "review_diff",
+    "category": "review",
+    "inferred_by": "dispatch runner"
+  },
+  "routing": {
+    "lane": "premium",
+    "workers": [
+      "claude_code",
+      "codex"
+    ],
+    "selected_worker": "gemini_cli",
+    "selection_reason": "first_available",
+    "review_with": "claude_code",
+    "fallback_lane": null
+  },
+  "prompt": {
+    "template": "dispatch_v1",
+    "word_count": 288,
+    "file_path": "prompt.md"
+  },
+  "execution": {
+    "worker": "gemini_cli",
+    "exit_code": 1,
+    "started": "2026-08-07T06:25:08.126797+00:00",
+    "completed": "2026-08-07T06:25:13.094008+00:00",
+    "duration_seconds": 5.0
+  },
+  "output": {
+    "errors": [],
+    "message_preview": ""
+  },
+  "retry": {
+    "attempt": 1,
+    "previous_traces": [],
+    "escalated": false
+  },
+  "cost": {
+    "estimated_cost_usd": 0,
+    "worker_cost_basis": "subscription"
+  },
+  "config_snapshot": {
+    "lanes_sha": "ff7dfc6"
+  },
+  "status": "failed"
+}

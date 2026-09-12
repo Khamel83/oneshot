@@ -1,0 +1,77 @@
+{
+  "task_id": "UBjQJdSL3GhCdkAUao2u2L",
+  "detail": {
+    "ok": true,
+    "request_id": "0e35103fb464e4f1d8f3671088f7a573",
+    "task": {
+      "agent_profile": "manus-1.6-lite",
+      "created_at": "1777696728",
+      "created_by_api_key": {
+        "id": "TRML7NYNXUxnnypfXMRFWY",
+        "name": "oneshot"
+      },
+      "credit_usage": 6,
+      "id": "UBjQJdSL3GhCdkAUao2u2L",
+      "share_visibility": "private",
+      "status": "stopped",
+      "task_type": "standard",
+      "task_url": "https://manus.im/app/UBjQJdSL3GhCdkAUao2u2L",
+      "title": "Ready",
+      "updated_at": "1777696734"
+    }
+  },
+  "messages": {
+    "has_more": false,
+    "messages": [
+      {
+        "id": "uOxq4fZC2MKAq0GTEqV5LT",
+        "status_update": {
+          "agent_status": "stopped",
+          "brief": "Manus finished working",
+          "description": "Manus has completed the current task and is ready for new requests or revisions."
+        },
+        "timestamp": "1777696734981",
+        "type": "status_update"
+      },
+      {
+        "assistant_message": {
+          "content": "READY. I am standing by to execute your task. Please provide your instructions."
+        },
+        "id": "qcH8TD2MSvWhWDlka5QHLL",
+        "timestamp": "1777696734760",
+        "type": "assistant_message"
+      },
+      {
+        "assistant_message": {
+          "content": "READY"
+        },
+        "id": "cqwZpR7MkAjXGt5XUytWtk",
+        "timestamp": "1777696731152",
+        "type": "assistant_message"
+      },
+      {
+        "id": "mML9pjqjibF0hd2jIqPZyY-1",
+        "status_update": {
+          "agent_status": "running",
+          "brief": "Manus is running",
+          "description": "Manus is working on your request"
+        },
+        "timestamp": "1777696729230",
+        "type": "status_update"
+      },
+      {
+        "id": "Hn7nmCyUzGQo3xXfUP6I0R",
+        "timestamp": "1777696728432",
+        "type": "user_message",
+        "user_message": {
+          "content": "say READY",
+          "message_type": "text"
+        }
+      }
+    ],
+    "ok": true,
+    "request_id": "640a52f2e1c482b58d2daafaca572a92",
+    "task_id": "UBjQJdSL3GhCdkAUao2u2L"
+  },
+  "status": "stopped"
+}

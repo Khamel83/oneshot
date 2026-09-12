@@ -1,0 +1,54 @@
+{
+  "trace_id": "doc_draft-2026-07-18-191202-manus",
+  "schema_version": "1",
+  "timestamp": "2026-07-18T19:12:02.798751+00:00",
+  "harness_version": "14.2",
+  "classification": {
+    "description": "Research: Locate the best available OFFICIAL or authenticated full-opinion source URLs and exact publication metadata for these California family-law cases: See v. See (1966) 64 Cal.2d 778; In re Marr",
+    "task_class": "doc_draft",
+    "category": "research",
+    "inferred_by": "dispatch runner"
+  },
+  "routing": {
+    "lane": "cheap",
+    "workers": [
+      "manus",
+      "gemini_cli",
+      "codex",
+      "glm_claude"
+    ],
+    "selected_worker": "manus",
+    "selection_reason": "first_available",
+    "review_with": "claude_code",
+    "fallback_lane": "balanced"
+  },
+  "prompt": {
+    "template": "dispatch_v1",
+    "word_count": 237,
+    "file_path": "prompt.md"
+  },
+  "execution": {
+    "worker": "manus",
+    "exit_code": 0,
+    "started": "2026-07-18T19:12:02.798751+00:00",
+    "completed": "2026-07-18T19:20:32.451386+00:00",
+    "duration_seconds": 509.7
+  },
+  "output": {
+    "errors": [],
+    "message_preview": "Here is the comprehensive research report on California family law cases, including official source URLs, publication metadata, key holdings, and source trust analysis.\n\nI have successfully gathered t"
+  },
+  "retry": {
+    "attempt": 1,
+    "previous_traces": [],
+    "escalated": false
+  },
+  "cost": {
+    "estimated_cost_usd": 0,
+    "worker_cost_basis": "subscription"
+  },
+  "config_snapshot": {
+    "lanes_sha": "ff7dfc6"
+  },
+  "status": "succeeded"
+}

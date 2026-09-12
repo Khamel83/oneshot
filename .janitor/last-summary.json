@@ -1,32 +1,35 @@
 {
   "decisions": [
     {
-      "what": "Added cron entry for daily credit refresh",
-      "why": "Automate daily credit refresh at 00:01 UT"
+      "what": "Copied claude-shell-setup.sh to remote hosts via scp for execution",
+      "why": "Ensures the script is present on the target machines before running it"
     },
     {
-      "what": "Created/edited manus-credits.md with API field names",
-      "why": "Document discovered Manus API fields"
+      "what": "Configured npm global prefix to ~/.npm-global and added it to PATH",
+      "why": "Allows globally installed npm packages to be accessible without sudo"
     },
     {
-      "what": "Modified and compiled core/dispatch/run.py",
-      "why": "Integrate manus functionality and verify syntax"
-    },
-    {
-      "what": "Pushed changes to master branch",
-      "why": "Persist modifications"
-    },
-    {
-      "what": "Searched config files for 'manus' references",
-      "why": "Locate configuration definitions"
+      "what": "Ran the setup script with SHELL_TYPE=zsh and --install flag",
+      "why": "Installs required dependencies and configures the environment in a non\u2011interactive way"
     }
   ],
-  "blockers": [],
+  "blockers": [
+    {
+      "what": "Incomplete git commit message",
+      "reason": "Commit message is just \"fix: \" without a description, preventing a successful commit"
+    },
+    {
+      "what": "Background npm install may not have completed",
+      "reason": "The command is run with \"&\" and its output is not waited on, risking unfinished installation"
+    },
+    {
+      "what": "Truncated command output",
+      "reason": "Some ssh commands cut off mid\u2011output (e.g., \"oc --help 2>&1 | h\"), indicating possible incomplete execution or logging"
+    }
+  ],
   "discoveries": [
-    "Daily credit refresh scheduled via cron at 00:01 UT",
-    "Manus API field names documented in manus-api-field-names.md",
-    "Latest dispatch-credits.jsonl entries show credit activity",
-    "'manus' found in workers.yaml, lanes.yaml, models.yaml configurations",
-    "run.py compiled successfully after modifications"
+    "The script successfully configures npm global prefix and updates PATH",
+    "Both cc and oc command\u2011line tools are available and can be version\u2011checked remotely",
+    "The setup script can be executed non\u2011interactively with shell sourcing"
   ]
 }

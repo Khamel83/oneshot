@@ -1,6 +1,6 @@
 {
   "cluster_count": 13,
-  "total_documents": 322,
+  "total_documents": 343,
   "clusters": [
     {
       "directory": "eval",
@@ -15,7 +15,7 @@
     },
     {
       "directory": "docs",
-      "file_count": 66,
+      "file_count": 68,
       "files": [
         "docs/DELEGATION_MODEL.md",
         "docs/LLM-OVERVIEW.md",
@@ -26,13 +26,13 @@
     },
     {
       "directory": ".claude",
-      "file_count": 43,
+      "file_count": 58,
       "files": [
         ".claude/agents/INDEX.md",
         ".claude/agents/TEMPLATE.md",
-        ".claude/commands/dispatch.md",
-        ".claude/commands/escalate-worker.md",
-        ".claude/commands/review-worker.md"
+        ".claude/commands/adversarial-review.md",
+        ".claude/commands/conduct.md",
+        ".claude/commands/debug.md"
       ]
     },
     {
@@ -48,7 +48,7 @@
     },
     {
       "directory": "1shot",
-      "file_count": 19,
+      "file_count": 20,
       "files": [
         "1shot/2026-04-27-plan-l-hardening-PROJECT.md",
         "1shot/2026-04-27-plan-l-hardening-ROADMAP.md",
@@ -69,6 +69,17 @@
       ]
     },
     {
+      "directory": "(root)",
+      "file_count": 17,
+      "files": [
+        ".sops.yaml",
+        "AGENTS.md",
+        "ARCHIVED.md",
+        "CENTRAL_SECRETS.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
       "directory": ".opencode",
       "file_count": 14,
       "files": [
@@ -77,17 +88,6 @@
         ".opencode/agents/oneshot.md",
         ".opencode/agents/reviewer.md",
         ".opencode/commands/conduct.md"
-      ]
-    },
-    {
-      "directory": "(root)",
-      "file_count": 14,
-      "files": [
-        ".sops.yaml",
-        "AGENTS.md",
-        "CENTRAL_SECRETS.md",
-        "CHANGELOG.md",
-        "CLAUDE.local.md"
       ]
     },
     {

@@ -1,0 +1,5 @@
+Applied the narrow correction to [MSA_v6_6_SYNTHESIZED_COUNSEL_SHAREABLE.md](/Volumes/2TB_SSD/GitHub/divorce/.worktrees/msa-v6-5/NEGOTIATION/DRAFTS/MSA_v6_6_SYNTHESIZED_COUNSEL_SHAREABLE.md).
+
+Updated address notice, Eid makeup, exchange mechanics, overlap hierarchy, and vacation tie-break wording. Allocations and economics were unchanged.
+
+`rg` checks passed; `git diff --check` returned no errors.

@@ -1,0 +1,27 @@
+{
+  "files": [
+    "scripts/sync-all-projects.sh",
+    "scripts/state.sh",
+    "scripts/oc",
+    "ssh/install.sh",
+    "ssh/aliases.conf",
+    "scripts/oneshot-update.sh",
+    "scripts/claude-shell-setup.sh",
+    "scripts/claude-shell-setup.sh",
+    "/Users/macmini/.zshrc",
+    "/Users/macmini/.claude/plans/playful-sniffing-alpaca.md"
+  ],
+  "commands": [
+    "Ran: ssh -o ConnectTimeout=10 khamel83@100.112.130.100 \"sed -n '26,60p' ~/.bashrc\" 2>&1",
+    "Ran: ssh -o ConnectTimeout=10 khamel83@100.112.130.100 \"sed -n '107,130p' ~/.bashrc\" 2>&1",
+    "Ran: ssh -o ConnectTimeout=10 ubuntu@100.126.13.70 \"echo 'Checking CLIs:'; which codex 2>&1 || echo 'cod",
+    "Ran: ssh -o ConnectTimeout=10 khamel83@100.112.130.100 \"echo 'Checking CLIs:'; which codex 2>&1 || echo ",
+    "Ran: echo \"=== macmini CLIs ===\" && echo \"codex: /opt/homebrew/bin/codex\" && echo \"gemini: /opt/home",
+    "Ran: which gemini && gemini --help 2>&1 | head -40",
+    "Ran: which codex && codex --help 2>&1 | head -40",
+    "Ran: cat /Users/macmini/.zshrc",
+    "Ran: ssh ubuntu@100.126.13.70 \"cat ~/.bashrc | grep -A 15 'oc()'\" 2>&1",
+    "Ran: ssh khamel83@100.112.130.100 \"cat ~/.bashrc | grep -A 15 'oc()'; which codex gemini opencode 2>/dev"
+  ],
+  "session_count": 42
+}

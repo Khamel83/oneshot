@@ -1,5 +1,5 @@
 {
-  "files_with_imports": 26,
+  "files_with_imports": 28,
   "impact_ranking": [
     {
       "file": "core/task_schema.py",
@@ -11,6 +11,10 @@
     },
     {
       "file": "core/router/lane_policy.py",
+      "downstream_count": 4
+    },
+    {
+      "file": "oneshot_cli.py",
       "downstream_count": 4
     },
     {
@@ -34,11 +38,7 @@
       "downstream_count": 1
     },
     {
-      "file": "core/dispatch/direct_api.py",
-      "downstream_count": 1
-    },
-    {
-      "file": "oneshot_cli/doctor_cmd.py",
+      "file": "core/search.py",
       "downstream_count": 1
     }
   ]

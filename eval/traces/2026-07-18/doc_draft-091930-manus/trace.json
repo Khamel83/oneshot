@@ -1,0 +1,54 @@
+{
+  "trace_id": "doc_draft-2026-07-18-091930-manus",
+  "schema_version": "1",
+  "timestamp": "2026-07-18T09:19:30.995606+00:00",
+  "harness_version": "14.2",
+  "classification": {
+    "description": "Research California primary authority current as of 2026-07-18 for family dissolution disclosures, service, deadline computation, and official forms implicated by the Zoheri filings: FL-100, FL-110, F",
+    "task_class": "doc_draft",
+    "category": "research",
+    "inferred_by": "dispatch runner"
+  },
+  "routing": {
+    "lane": "cheap",
+    "workers": [
+      "manus",
+      "gemini_cli",
+      "codex",
+      "glm_claude"
+    ],
+    "selected_worker": "manus",
+    "selection_reason": "first_available",
+    "review_with": "claude_code",
+    "fallback_lane": "balanced"
+  },
+  "prompt": {
+    "template": "dispatch_v1",
+    "word_count": 82,
+    "file_path": "prompt.md"
+  },
+  "execution": {
+    "worker": "manus",
+    "exit_code": 0,
+    "started": "2026-07-18T09:19:30.995606+00:00",
+    "completed": "2026-07-18T09:24:21.104647+00:00",
+    "duration_seconds": 290.1
+  },
+  "output": {
+    "errors": [],
+    "message_preview": "I have completed the research on California primary authority for family dissolution disclosures, service, and deadline computation as of July 18, 2026. The final report, including citations, form rev"
+  },
+  "retry": {
+    "attempt": 1,
+    "previous_traces": [],
+    "escalated": false
+  },
+  "cost": {
+    "estimated_cost_usd": 0,
+    "worker_cost_basis": "subscription"
+  },
+  "config_snapshot": {
+    "lanes_sha": "ff7dfc6"
+  },
+  "status": "succeeded"
+}

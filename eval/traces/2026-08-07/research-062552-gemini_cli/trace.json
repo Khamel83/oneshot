@@ -1,0 +1,53 @@
+{
+  "trace_id": "research-2026-08-07-062552-gemini_cli",
+  "schema_version": "1",
+  "timestamp": "2026-08-07T06:25:52.621667+00:00",
+  "harness_version": "14.2",
+  "classification": {
+    "description": "Return exactly READY.",
+    "task_class": "research",
+    "category": "research",
+    "inferred_by": "dispatch runner"
+  },
+  "routing": {
+    "lane": "research",
+    "workers": [
+      "manus",
+      "gemini_cli",
+      "codex"
+    ],
+    "selected_worker": "gemini_cli",
+    "selection_reason": "first_available",
+    "review_with": "claude_code",
+    "fallback_lane": "balanced"
+  },
+  "prompt": {
+    "template": "dispatch_v1",
+    "word_count": 3,
+    "file_path": "prompt.md"
+  },
+  "execution": {
+    "worker": "gemini_cli",
+    "exit_code": 1,
+    "started": "2026-08-07T06:25:52.621667+00:00",
+    "completed": "2026-08-07T06:25:55.577528+00:00",
+    "duration_seconds": 3.0
+  },
+  "output": {
+    "errors": [],
+    "message_preview": ""
+  },
+  "retry": {
+    "attempt": 1,
+    "previous_traces": [],
+    "escalated": false
+  },
+  "cost": {
+    "estimated_cost_usd": 0,
+    "worker_cost_basis": "subscription"
+  },
+  "config_snapshot": {
+    "lanes_sha": "ff7dfc6"
+  },
+  "status": "failed"
+}

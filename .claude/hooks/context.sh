@@ -1,0 +1,1 @@
+/Users/macmini/github/gamez/oneshot/.claude/hooks/context-v8.py

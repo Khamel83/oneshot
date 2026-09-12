@@ -1,0 +1,164 @@
+{
+  "changes_count": 139,
+  "time_window_days": 7,
+  "recent_changes": [
+    {
+      "file": ".oneshot/config/models.yaml",
+      "change_count": 6,
+      "authors": [
+        "unknown",
+        "Test User",
+        "Khamel83"
+      ]
+    },
+    {
+      "file": "config/workers.yaml",
+      "change_count": 5,
+      "authors": [
+        "unknown",
+        "Test User",
+        "Khamel83"
+      ]
+    },
+    {
+      "file": ".janitor/commit-enrichments.json",
+      "change_count": 4,
+      "authors": [
+        "unknown",
+        "Test User",
+        "Khamel83"
+      ]
+    },
+    {
+      "file": ".janitor/last-summary.json",
+      "change_count": 4,
+      "authors": [
+        "unknown",
+        "Khamel83"
+      ]
+    },
+    {
+      "file": ".janitor/pending-tasks-prev.md",
+      "change_count": 4,
+      "authors": [
+        "unknown",
+        "Khamel83"
+      ]
+    },
+    {
+      "file": ".janitor/pending-tasks.md",
+      "change_count": 4,
+      "authors": [
+        "unknown",
+        "Khamel83"
+      ]
+    },
+    {
+      "file": "docs/sessions/index.md",
+      "change_count": 4,
+      "authors": [
+        "unknown"
+      ]
+    },
+    {
+      "file": "README.md",
+      "change_count": 4,
+      "authors": [
+        "unknown",
+        "Khamel83"
+      ]
+    },
+    {
+      "file": ".claude/skills/_shared/providers.md",
+      "change_count": 4,
+      "authors": [
+        "Test User",
+        "unknown"
+      ]
+    },
+    {
+      "file": ".claude/rules/delegation-enforcement.md",
+      "change_count": 3,
+      "authors": [
+        "Test User",
+        "Khamel83"
+      ]
+    },
+    {
+      "file": ".claude/skills/conduct/SKILL.md",
+      "change_count": 3,
+      "authors": [
+        "Test User",
+        "Khamel83"
+      ]
+    },
+    {
+      "file": ".claude/skills/research/SKILL.md",
+      "change_count": 3,
+      "authors": [
+        "Test User",
+        "Khamel83"
+      ]
+    },
+    {
+      "file": ".janitor/code-smells.json",
+      "change_count": 3,
+      "authors": [
+        "unknown",
+        "Test User",
+        "Khamel83"
+      ]
+    },
+    {
+      "file": ".janitor/critical-files.json",
+      "change_count": 3,
+      "authors": [
+        "unknown",
+        "Test User",
+        "Khamel83"
+      ]
+    },
+    {
+      "file": ".janitor/dep-graph.json",
+      "change_count": 3,
+      "authors": [
+        "unknown"
+      ]
+    },
+    {
+      "file": ".janitor/digest.md",
+      "change_count": 3,
+      "authors": [
+        "unknown"
+      ]
+    },
+    {
+      "file": ".janitor/doc-clusters.json",
+      "change_count": 3,
+      "authors": [
+        "unknown"
+      ]
+    },
+    {
+      "file": ".janitor/doc-crossrefs.json",
+      "change_count": 3,
+      "authors": [
+        "unknown"
+      ]
+    },
+    {
+      "file": ".janitor/doc-orphans.json",
+      "change_count": 3,
+      "authors": [
+        "unknown"
+      ]
+    },
+    {
+      "file": ".janitor/doc-recent-activity.json",
+      "change_count": 3,
+      "authors": [
+        "unknown"
+      ]
+    }
+  ]
+}
